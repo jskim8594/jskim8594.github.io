@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김정실 포트폴리오</title>
+<meta name="claude:search" content="B2B AI 마케팅과 서비스기획 경력을 담은 한 페이지 개인 포트폴리오 웹사이트. 소개, 경력, 프로젝트, 역량, 연락처를 스크롤하며 보고, 프로젝트마다 성과 수치와 차트가 함께 나온다. 흰 바탕에 굵은 검정 제목, 보라·하늘 그라데이션 포인트, 둥근 카드 레이아웃. 이력서 사이트, 커리어 포트폴리오.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0f13);--alt:light-dark(#f7f8fa,#15171d);--card:light-dark(#ffffff,#1b1e25);--ink:light-dark(#111318,#f2f3f6);--sub:light-dark(#5f6672,#a6adba);--line:light-dark(#e8eaef,#2a2e37);--pur:#7c5cff;--sky:#38a8f5;--grad:linear-gradient(90deg,#7c5cff,#38a8f5);--btn:light-dark(#111318,#f2f3f6);--btnt:light-dark(#ffffff,#111318)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+.band{padding:clamp(72px,9vw,120px) max(5vw,16px)}.alt{background:var(--alt)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.03em;font-weight:800}
+.eyebrow{font-size:13px;font-weight:700;color:var(--pur);letter-spacing:.08em;margin-bottom:10px}
+h2{font-size:clamp(32px,4.6vw,48px);margin-bottom:40px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;font-weight:600;color:var(--sub);margin:0 6px 8px 0}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.dark{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+header .logo{font-weight:800;font-size:19px;text-decoration:none;color:var(--ink);white-space:nowrap;letter-spacing:-.02em}
+header nav{display:flex;gap:4px}
+header nav a{padding:10px 14px;font-size:15px;font-weight:500;text-decoration:none;color:var(--ink);border-radius:8px}
+header nav a:hover,header nav a:focus-visible{color:var(--pur)}
+header .cta{background:var(--btn);color:var(--btnt);padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+@media(max-width:720px){header nav{display:none}}
+</style>
+<header style="padding-inline:max(5vw,16px)"><div class="wrap">
+  <a class="logo" href="#top">김정실 포트폴리오</a>
+  <nav><a href="#about">소개</a><a href="#experience">경력</a><a href="#project">프로젝트</a><a href="#skills">스킬</a></nav>
+  <a class="cta" href="#contact">연락하기</a>
+</div></header>
+
+<style>
+#top{position:relative;overflow:hidden;padding-top:clamp(80px,11vw,150px)}
+#top::before,#top::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;pointer-events:none}
+#top::before{width:420px;height:420px;background:#c9b8ff;right:-120px;top:-120px}
+#top::after{width:360px;height:360px;background:#bfe6ff;left:-140px;bottom:-140px}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(52px,7.5vw,84px);letter-spacing:-.04em;margin-bottom:18px}
+.hero .tag{font-size:clamp(22px,2.8vw,30px);font-weight:800;line-height:1.35;letter-spacing:-.03em;margin:0 0 18px}
+.hero .intro{color:var(--sub);margin:0 0 30px;max-width:48ch}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px}
+.statbox{background:linear-gradient(135deg,color-mix(in srgb,#7c5cff 10%,var(--card)),color-mix(in srgb,#38a8f5 10%,var(--card)));border:1px solid var(--line);border-radius:22px;padding:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.stat{background:var(--card);border-radius:14px;padding:18px 12px;text-align:center;box-shadow:0 4px 16px rgba(17,19,24,.05)}
+.stat b{display:block;font-size:clamp(28px,3.4vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.stat b i{font-style:normal;font-size:.55em;color:var(--pur);margin-left:2px}
+.stat span{display:block;font-size:13px;color:var(--sub);margin-top:6px;line-height:1.35}
+.scue{text-align:center;color:var(--sub);font-size:13px;margin-top:64px;position:relative}
+.scue::after{content:"";display:block;width:1px;height:32px;background:var(--line);margin:8px auto 0}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<section id="top" class="band"><div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>김정실</h1>
+      <p class="tag">AI 기술을 <span class="gt">고객의 언어로</span>,<br>고객 접점을 <span class="gt">영업 기회로</span> 만드는 마케터입니다.</p>
+      <p class="intro">PR 대행사에서 시작해 플랫폼 런칭과 브랜드 마케팅을 거쳐, Vision AI 전문기업 메사쿠어컴퍼니에서 5년간 B2B 마케팅을 총괄했습니다. 지금은 신텍정보시스템 UX팀 팀장으로 이커머스 서비스기획을 이끌고 있습니다.</p>
+      <div class="btns"><a class="btn dark" href="#experience">경력 보기 →</a><a class="btn" href="#project">프로젝트 보기</a></div>
+    </div>
+    <div>
+      <div class="statbox">
+        <div class="stat"><b>13<i>+</i></b><span>Years of Experience</span></div>
+        <div class="stat"><b>113<i>건</i></b><span>레노버 캠페인<br>기술 도입 상담</span></div>
+        <div class="stat"><b>6.6<i>배</i></b><span>연간 미디어 노출<br>20건 → 132건</span></div>
+        <div class="stat"><b>1.79<i>억</i></b><span>정부 수출바우처<br>누적 확보</span></div>
+      </div>
+      <div><span class="pill">B2B 마케팅</span><span class="pill">글로벌 전시</span><span class="pill">리드 제너레이션</span><span class="pill">언론홍보</span><span class="pill">파트너 마케팅</span><span class="pill">서비스 기획</span></div>
+    </div>
+  </div>
+  <div class="scue">스크롤하기</div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.about p{color:var(--sub);margin:0 0 18px}
+.about p b{color:var(--ink)}
+.acards{display:grid;gap:12px}
+.ac{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;display:flex;gap:16px;align-items:flex-start}
+.ac .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--pur) 12%,var(--card))}
+.ac .ic svg{width:22px;height:22px;fill:none;stroke:var(--pur);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ac h3{font-size:17px;margin-bottom:4px;letter-spacing:-.02em}
+.ac p{margin:0;font-size:14px;color:var(--sub)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band alt"><div class="wrap">
+  <div class="eyebrow">ABOUT ME</div>
+  <h2>어려운 기술을<br>시장이 이해하는 말로.</h2>
+  <div class="about">
+    <div>
+      <p>쿠팡·타임스퀘어 언론홍보 대행으로 커리어를 시작해, 육아용품·건축 플랫폼·홈 인테리어 쇼핑몰·라이브커머스까지 <b>플랫폼 서비스의 0→1 런칭과 신규 브랜드의 시장 진입</b>을 반복해서 경험했습니다.</p>
+      <p><b>메사쿠어컴퍼니</b>에서는 마케팅팀을 총괄하며 B2B 얼굴인식 솔루션을 금융·공공·교육 산업별 메시지로 구조화하고, <b>글로벌 전시 · 파트너 공동 마케팅 · 언론홍보 · 콘텐츠</b>를 하나의 리드 파이프라인으로 연결했습니다.</p>
+      <p>현재는 <b>신텍정보시스템 UX팀 팀장</b>으로 유한킴벌리 맘큐 등 이커머스 채널의 요구사항 정의와 정책 정비를 이끌며, 마케터의 고객 시선을 서비스 설계로 옮기고 있습니다.</p>
+    </div>
+    <div class="acards">
+      <div class="ac"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><div><h3>리드 제너레이션</h3><p>전시·캠페인 컨택을 분류하고 우선순위를 매겨 영업 파이프라인으로 전달</p></div></div>
+      <div class="ac"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H4zM8 19h8M12 15v4"/></svg></div><div><h3>전시 · 세미나</h3><p>GITEX·MWC 등 국내외 전시와 공동 기술 세미나 13회 기획·운영</p></div></div>
+      <div class="ac"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12H4zM8 10h8M8 14h8M8 18h5"/></svg></div><div><h3>PR · 콘텐츠</h3><p>보도 아이템을 상시 발굴하는 체계, 영상·홈페이지·브로셔 제작 총괄</p></div></div>
+      <div class="ac"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h3M8 16h6"/></svg></div><div><h3>서비스 기획</h3><p>요구사항 정의서, 정책서 현행화, 백오피스 화면 기획, 팀 업무표준화</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.jobs{display:grid;gap:16px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,34px)}
+.job.main{box-shadow:0 8px 30px rgba(17,19,24,.06)}
+.job h3{font-size:20px;letter-spacing:-.02em}
+.job .per{color:var(--pur);font-weight:700;font-size:14px;margin-top:6px}
+.job .per .now{display:inline-block;margin-left:8px;background:var(--grad);color:#fff;font-size:12px;padding:2px 10px;border-radius:999px;vertical-align:1px}
+.job hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.job ul{list-style:none;margin:0;padding:0}
+.job li{position:relative;padding-left:18px;margin-bottom:8px;color:var(--sub);font-size:15px}
+.job li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--sky)}
+.job li b{color:var(--ink);font-weight:600}
+.prev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.prev .job h3{font-size:18px}
+.edu{margin-top:20px;font-size:14px;color:var(--sub)}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <div class="eyebrow">WORK EXPERIENCE</div>
+  <h2>경력 사항</h2>
+  <div class="jobs" id="jobs"></div>
+  <div class="prev" id="prev" style="margin-top:16px"></div>
+  <p class="edu">학력 · 인하대학교 한국어문학과 졸업 (2011)</p>
+</div></section>
+
+<style>
+.projs{display:grid;gap:28px}
+.pj .yr{display:inline-block;background:var(--grad);color:#fff;font-size:13px;font-weight:700;padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.pcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 10px 36px rgba(17,19,24,.06)}
+.pcard .tx{padding:clamp(26px,3.4vw,42px)}
+.pcard .no{font-size:13px;font-weight:700;color:var(--pur);margin-bottom:6px}
+.pcard h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.03em;margin-bottom:8px}
+.pcard .when{font-size:14px;color:var(--sub);margin-bottom:16px}
+.pcard .desc{color:var(--sub);margin:0 0 22px;font-size:15px}
+.chk{list-style:none;padding:0;margin:0 0 22px}
+.chk li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;margin-bottom:14px}
+.chk li::before{content:"✓";width:22px;height:22px;border-radius:6px;background:#3fb950;color:#fff;font-size:14px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.chk b{display:block;font-size:15px}
+.chk span{font-size:14px;color:var(--sub)}
+.pcard .vis{background:linear-gradient(140deg,color-mix(in srgb,#7c5cff 8%,var(--card)),color-mix(in srgb,#38a8f5 10%,var(--card)));padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.vt{font-size:13px;font-weight:700;color:var(--sub)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.num{background:var(--card);border-radius:14px;padding:16px;box-shadow:0 4px 14px rgba(17,19,24,.05)}
+.num b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.num span{font-size:13px;color:var(--sub);line-height:1.4;display:block;margin-top:4px}
+.num.hl b{color:var(--pur)}
+.fun{display:grid;gap:8px}
+.fun div{background:var(--grad);color:#fff;border-radius:12px;padding:14px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-inline:auto}
+.fun b{font-size:clamp(22px,2.6vw,28px);font-weight:800}
+.fun span{font-size:14px;opacity:.92}
+.bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;height:200px;background:var(--card);border-radius:16px;padding:18px 18px 0}
+.bars div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bars b{font-size:15px;margin-bottom:6px}
+.bars i{display:block;width:100%;max-width:56px;border-radius:8px 8px 0 0;background:color-mix(in srgb,var(--pur) 30%,var(--card))}
+.bars div.top i{background:var(--grad)}
+.bars small{font-size:13px;color:var(--sub);padding:8px 0}
+.tl{background:var(--card);border-radius:16px;padding:14px 18px;max-height:340px;overflow:auto}
+.tl div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tl div:last-child{border:0}
+.tl em{font-style:normal;color:var(--pur);font-weight:700}
+.tl .k{font-weight:700}
+.list{background:var(--card);border-radius:16px;padding:6px 18px}
+.list div{padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:600;display:flex;gap:10px}
+.list div:last-child{border:0}
+.list div::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--grad);margin-top:.5em}
+.tags .pill{background:var(--alt)}
+@media(max-width:860px){.pcard{grid-template-columns:1fr}}
+</style>
+<section id="project" class="band alt"><div class="wrap">
+  <div class="eyebrow">PROJECT</div>
+  <h2>프로젝트</h2>
+  <div class="projs" id="projs"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.skc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.skc h3{font-size:17px;margin-bottom:14px;letter-spacing:-.02em}
+.skc .pill{background:var(--alt);color:var(--ink);font-weight:500}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <div class="eyebrow">SKILLS &amp; TOOLS</div>
+  <h2>보유 역량</h2>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+#contact{text-align:center;background:var(--alt);position:relative;overflow:hidden}
+#contact h2{margin-bottom:14px}
+#contact p{color:var(--sub);margin:0 auto 30px;max-width:52ch}
+#contact .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+#contact .addr{margin-top:20px;font-size:15px;color:var(--sub)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:26px 0;font-size:14px;color:var(--sub)}
+footer b{color:var(--ink)}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <div class="eyebrow">CONTACT</div>
+  <h2>함께 일하고 싶다면<br>언제든 연락주세요.</h2>
+  <p>기술을 이해하는 마케터가 영업의 다음 실적을 만듭니다.</p>
+  <div class="btns"><a class="btn dark" href="mailto:jskim8594@gmail.com">이메일 보내기 →</a><a class="btn" href="tel:01099198594">전화하기</a></div>
+  <div class="addr">jskim8594@gmail.com · 010-9919-8594</div>
+</div></section>
+<footer style="padding-inline:max(5vw,16px)"><div class="wrap"><b>김정실 포트폴리오</b><span>© 2026 김정실. All rights reserved.</span></div></footer>
+
+<script>
+{
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const li=a=>a.map(x=>`<li>${e(x)}</li>`).join('');
+
+const main=[
+ {co:'신텍정보시스템',role:'기술사업부 UX팀 팀장 · 서비스기획',per:'2026.10 — 현재',now:1,
+  d:['유한킴벌리 맘큐·달다방·프로페셔널 채널 서비스기획 총괄 (서비스기획자·퍼블리셔 포함 5인 팀 리드)',
+     '고객사 요청 건 요구사항 정의서 작성 — 하기스 허그박스 내재화(0원 상품 주문 전환), 검색 가중치 설정 BO, 커뮤니티 댓글 UI 개선',
+     '맘큐 정책서 현행화, 반품·환불 정책 개선(반품 배송비 정상화), 리뷰 운영정책 고지(전자상거래법 개정 대응) 기획',
+     '팀 업무표준화 — 기획 산출물 양식 및 리더급 회의용 주간업무보고서 양식 정비',
+     '서비스기획 팀원 채용 서류 검토 및 면접 진행']},
+ {co:'메사쿠어컴퍼니',role:'마케팅팀 차장 · 팀장',per:'2021.09 — 2026.08 (5년)',
+  d:['Vision AI 얼굴인식 B2B 솔루션(UFACE · iJANUS) — 금융·공공·교육 고객 대상 마케팅 총괄',
+     'GITEX Global(두바이)·MWC 2026 4YFN 등 국내외 전시·세미나 13회 기획·운영, MOU 2건 체결',
+     '레노버 ISV 공동 마케팅 — 의사결정권자 627명 도달, 기술 도입 상담 113건 창출',
+     '언론홍보 체계 구축 — 연간 미디어 노출 20건(2022) → 132건(2024)',
+     '정부 수출바우처 4회 선정(누적 1억 7,860만 원), 국무총리상 등 기업 수상 전략·지원서 주도',
+     '브랜드 스토리·가이드, 서비스 네이밍·상표 등록, 국·영문 홈페이지 리뉴얼, 영상·브로셔 제작 총괄']}
+];
+const prev=[
+ {co:'넥스트업',role:'마케팅팀 과장',per:'2020.01 — 2021.08',d:['그립·네이버쇼핑라이브 라이브커머스 방송 51회 기획·진행','프로닥스 시트세제·온다 헤어드라이기 브랜드 마케팅 (인플루언서 공구·체험단·SNS)']},
+ {co:'(주)유진기업',role:'마케팅팀 대리',per:'2017.09 — 2019.05',d:['홈데이몰 사업기획 TF — 사업계획·쇼핑몰 프론트·어드민 개발 기획 참여','런칭 마케팅 — 제휴 CPA로 회원 약 3만 명 유치, 검색·쇼핑 광고 운영']},
+ {co:'와이네트워크',role:'마케팅팀 대리',per:'2016.11 — 2017.07',d:['건축·인테리어 플랫폼 ‘러브하우스’ 런칭 마케팅','JTBC ‘내 집이 나타났다’ 협찬, 조선일보 땅집go·리빙센스 제휴']},
+ {co:'에이원',role:'마케팅팀 대리',per:'2014.07 — 2016.03',d:['JOIE·NUNA·르그로베 육아용품 브랜드 신규 런칭 및 통합 마케팅','PPL·셀럽 협찬, 제휴 마케팅, 육아 박람회 부스 기획']},
+ {co:'커뮤니케이션신화',role:'PR팀 사원',per:'2012.01 — 2014.04',d:['쿠팡 언론홍보 대행 — 기업 이슈 기획자료·CEO 인터뷰 기획','경방 타임스퀘어 언론홍보 — 연간·월간 홍보 계획 및 유통 매체 관리']}
+];
+document.getElementById('jobs').innerHTML=main.map(j=>`<article class="job main"><h3>${e(j.co)} | ${e(j.role)}</h3><div class="per">${e(j.per)}${j.now?'<span class="now">재직 중</span>':''}</div><hr><ul>${li(j.d)}</ul></article>`).join('');
+document.getElementById('prev').innerHTML=prev.map(j=>`<article class="job"><h3>${e(j.co)} | ${e(j.role)}</h3><div class="per">${e(j.per)}</div><hr><ul>${li(j.d)}</ul></article>`).join('');
+
+const nums=(t,a)=>`<div class="vt">${e(t)}</div><div class="nums">${a.map(([n,l,h])=>`<div class="num${h?' hl':''}"><b>${e(n)}</b><span>${e(l)}</span></div>`).join('')}</div>`;
+const P=[
+ {yr:'2025',n:'PROJECT 01',t:'GITEX Global 2025 (두바이)',w:'2025.04 — 2025.10 · KOTRA 한국관',
+  d:'중동 첫 전시를 ‘한 번의 행사’가 아니라 리드 관리 체계로 설계해, 현장 컨택을 영업 파이프라인으로 연결했습니다.',
+  c:[['사전 — 타깃 선별','관심 바이어 1차 수집 → Short-list 선별, 금융·공공·교육 레퍼런스 중심 부스 메시지'],['현장 — 역할 분담 운영','영업 2 · 기술 2 · 마케팅 1의 5인 체계, 상담일지·직접 수집·앱 스캔 3채널 기록'],['사후 — 자산화','컨택·상담·협력 제안 수 계량 기준을 사내 최초 수립, 중동 진출 플랜 보고']],
+  tags:['글로벌 전시','리드 관리','시장 분석','MOU'],
+  v:nums('전시 성과',[['420건','현장·온라인 컨택 (명함 177 + 포털 243)',1],['150+','부스 상담'],['38건','언론 노출 (해외 35 · 국내 3)'],['2건','MOU 체결 (레바논·바레인 기업)',1]])+`<div class="vt" style="margin-top:6px">GCC는 데이터 주권 정책으로 온프레미스 인증을, EU는 디바이스 중심 인증을 선호 — 상담 내용을 지역별 제품 전략 제언으로 연결</div>`},
+ {yr:'2024',n:'PROJECT 02',t:'레노버 ISV 파트너십',w:'2024 · 고객성공사례 캠페인 + 공동 세미나',
+  d:'파트너사 채널을 빌려 금융·산업 의사결정권자에게 닿는 공동 마케팅을 기획·운영했습니다.',
+  c:[['고객성공사례 디지털 캠페인 5회','레노버 본사·셔터스톡 미국 스튜디오와 성공사례 영상 공동 제작, 고객사 CXO 뉴스레터 게재'],['Lenovo Tech Day 공동 세미나 (2024.11)','금융기관 핵심 타깃 DB 138명 구축 → 초청 이메일 캠페인'],['목표 초과 모객','40석 규모 행사에 47개 기관·기업 신청, 71명 사전등록']],
+  tags:['파트너 마케팅','리드 퍼널','이메일 캠페인','세미나'],
+  v:`<div class="vt">캠페인 리드 퍼널</div><div class="fun"><div style="width:100%"><b>627명</b><span>실무자·의사결정권자 도달</span></div><div style="width:84%"><b>374명</b><span>설문 참여</span></div><div style="width:68%"><b>113건</b><span>기술 도입 상담 신청</span></div></div>`},
+ {yr:'2023 — 2026',n:'PROJECT 03',t:'박람회 · 세미나 13회',w:'2023.05 — 2026.03',
+  d:'NVIDIA·인텔·레노버·SK 등 파트너 부스부터 해외 전시까지, 3년간 전시·세미나 13회를 기획·운영했습니다.',
+  c:[['파트너 생태계 전시','인텔 AI 서밋, SK AI Summit, ZDNet ACC+, Lenovo TechDay 부스 참여 및 기술 시연'],['에듀테크 코리아 페어 2023','해외 바이어 수출상담회 지원기업 선정 — 해외 4개사 매칭, 비즈니스 모델 공모전 우수상'],['MWC 2026 4YFN','SK텔레콤 부스 파트너 참가, 글로벌 바이어 대상 서비스 데모']],
+  tags:['전시 기획','부스 디자인','기술 시연 시나리오'],
+  v:`<div class="vt">전시 · 세미나 타임라인</div><div class="tl">${[['2023.05','국제인공지능대전 — NVIDIA 파트너 부스'],['2023.09','에듀테크 코리아 페어'],['2024.02','Lenovo TechDay ’24'],['2024.04','ZDNet ACC+ 2024'],['2024.06','인텔 AI 서밋 서울'],['2024.06','세종시·인텔 ICT 미래전략 인사이트'],['2024.11','Lenovo Tech Day 공동 세미나 (직접 기획)'],['2024.12','Lenovo OEM Innovation Forum'],['2025.02','Lenovo TechDay ’25 스폰서'],['2025.07','인텔 AI Summit 2025'],['2025.10','GITEX Global 2025 — MOU 2건',1],['2025.11','SK AI Summit 2025'],['2026.03','MWC 2026 4YFN',1]].map(([d,x,k])=>`<div><em>${e(d)}</em><span${k?' class="k"':''}>${e(x)}</span></div>`).join('')}</div>`},
+ {yr:'2025',n:'PROJECT 04',t:'신한금융그룹 베트남 오픈이노베이션',w:'2025.05 — 2025.11',
+  d:'글로벌 금융기관 PoC 기회를 만든 제안 커뮤니케이션 — 금융권 Pain Point 중심으로 메시지를 설계했습니다.',
+  c:[['제안 자료','참가 신청서·제안자료, 국·영문 발표자료 작성'],['데모데이 대응','배너·부스 디자인 기획, 성과사례집 질의 답변 작성'],['핵심 메시지','현지 환경 적합성, 위변조 방지(PAD) 규제 대응, 내부 인프라 운영 가능성']],
+  tags:['제안 커뮤니케이션','금융','국·영문 자료'],
+  v:`<div class="vt">결과</div><div class="list"><div>신한금융그룹 베트남 금융기관 대상 PoC 기회 확보</div><div>국내 매체 언론보도</div><div>국·영문 발표자료 및 데모데이 대응 완료</div></div>`},
+ {yr:'2022 — 2025',n:'PROJECT 05',t:'언론홍보 체계 구축',w:'2022.01 — 2025.12',
+  d:'보도 아이템을 ‘기다리는’ 대신 ‘찾아내는’ 프로세스로 바꿔, 연간 미디어 노출을 4년 만에 약 6배로 키웠습니다.',
+  c:[['이슈 상시 발굴','기술 공급·인증·MOU·수상을 상시 이슈화 — 연간 이슈 발굴 5건 → 23건(2024)'],['간접 노출 관리','파트너사 기사 속 자사 언급까지 관리 (2024년 85건)'],['대표 보도','행안부 모바일 주민등록증 얼굴인식 공급, 조달청 우수제품 지정, 온라인 시험 감독 누적 응시자 57만 명']],
+  tags:['언론홍보','보도자료','이슈 발굴'],
+  v:`<div class="vt">연간 미디어 노출 (건)</div><div class="bars">${[[2022,20],[2023,50],[2024,132,1],[2025,125]].map(([y,v,t])=>`<div class="${t?'top':''}"><b>${v}</b><i style="height:${Math.round(v/132*130)}px"></i><small>${y}</small></div>`).join('')}</div><div class="vt">2024년 전년 대비 164% 증가 · 2025년 중동 매체 35건 포함</div>`},
+ {yr:'2022 — 2026',n:'PROJECT 06',t:'수상 · 정부지원사업',w:'2022.01 — 2026.03',
+  d:'회사의 신뢰 자산과 마케팅 예산을 직접 확보하고, 이를 보도자료·회사소개서·홈페이지로 연결했습니다.',
+  c:[['수상 전략','2024년 수상 공모 7건 신청 → 2건 수상, 응모 전략과 공적조서·지원서 작성 주도'],['정부 수출바우처 4회 선정','중기부 3년 연속(2022–24) + 산업부(2026), 누적 1억 7,860만 원'],['재원 배분','확보 재원을 전시 참가와 영상·브로셔 제작에 전략 배분']],
+  tags:['정부지원사업','어워드','사업계획서'],
+  v:`<div class="nums"><div class="num hl" style="grid-column:1/-1"><b>1억 7,860만 원</b><span>정부 수출바우처 누적 확보 (4회 선정)</span></div></div><div class="vt">주요 수상 · 선정</div><div class="list">${['제19회 대한민국 인터넷대상 국무총리상','Power Korea 대전 과학기술정보통신부 장관상','혁신 프리미어 1000 (과기정통부·해수부)','신용보증기금 ‘퍼스트펭귄’ 선정','서울지방중소벤처기업청장상'].map(x=>`<div>${e(x)}</div>`).join('')}</div>`},
+ {yr:'2021 — 2026',n:'PROJECT 07',t:'콘텐츠 · 브랜드 시스템',w:'2021.09 — 2026.08',
+  d:'어려운 기술을 3분 영상과 홈페이지·브로셔 콘텐츠로 풀어, 전시와 영업 미팅의 기본 소개 자료로 만들었습니다.',
+  c:[['영상','회사소개 브랜딩 영상, 기술 데모 영상, 행사 현장 스케치 영상 제작 기획'],['홈페이지 · 인쇄물','솔루션 정의부터 국·영문 홈페이지 리뉴얼, 회사소개서·브로셔·e-Book까지'],['브랜드','브랜드 스토리·가이드 기획, 서비스 네이밍 개발 및 상표 등록']],
+  tags:['브랜드 기획','홈페이지 리뉴얼','영상 콘텐츠'],
+  v:nums('제작 자산',[['영상','브랜딩 · 기술 데모 · 현장 스케치'],['웹','국·영문 홈페이지 리뉴얼',1],['인쇄','회사소개서 · 브로셔 · e-Book'],['브랜드','스토리 · 가이드 · 네이밍 · 상표',1]])}
+];
+document.getElementById('projs').innerHTML=P.map(p=>`<div class="pj"><span class="yr">${e(p.yr)}</span><article class="pcard"><div class="tx"><div class="no">${e(p.n)}</div><h3>${e(p.t)}</h3><div class="when">${e(p.w)}</div><p class="desc">${e(p.d)}</p><ul class="chk">${p.c.map(([b,s])=>`<li><div><b>${e(b)}</b><span>${e(s)}</span></div></li>`).join('')}</ul><div class="tags">${p.tags.map(x=>`<span class="pill">${e(x)}</span>`).join('')}</div></div><div class="vis">${p.v}</div></article></div>`).join('');
+
+const S=[
+ ['마케팅 전략',['전략기획','시장조사·분석','브랜드기획','IMC','예산 계획·집행']],
+ ['B2B 리드 · 전시',['글로벌 전시 기획','리드 관리','파트너 공동 마케팅','이메일 캠페인','세미나 모객']],
+ ['PR · 콘텐츠',['언론홍보','보도자료','콘텐츠기획','영상·브로셔 기획','수상·정부지원 지원서']],
+ ['디지털 · 커머스',['키워드·쇼핑 광고','제휴 CPA','바이럴·소셜미디어','라이브커머스','인플루언서']],
+ ['서비스 기획',['요구사항 정의서','정책서','백오피스 기획','업무표준화','팀 리딩']]
+];
+document.getElementById('sk').innerHTML=S.map(([h,a])=>`<div class="skc"><h3>${e(h)}</h3>${a.map(x=>`<span class="pill">${e(x)}</span>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
